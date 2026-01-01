@@ -101,7 +101,7 @@ Metrics mapping (how business goals map to metrics):
 4. Open the Jupyter Notebook:
 
    - jupyter lab  (or jupyter notebook)
-   - Open `aml_threshold_optimization.ipynb` (or `notebooks/aml_threshold_optimization_rearranged.ipynb` for the reorganized demo)
+   - Open (`notebooks/aml_threshold_optimization_v1.ipynb`)
 
 5. Notebook execution guidance (recommended order):
 

@@ -1,0 +1,74 @@
+<html><head><title>Per-Rule Recommendations</title></head><body>
+<h1>Per-Rule Recommendations (top 5)</h1>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>rule_id</th>
+      <th>alerts_before</th>
+      <th>precision_before</th>
+      <th>recall_before</th>
+      <th>delta_TPR</th>
+      <th>delta_FPR</th>
+      <th>priority_score</th>
+      <th>recommendation</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>R7</td>
+      <td>17591</td>
+      <td>0.003</td>
+      <td>0.119</td>
+      <td>-0.119</td>
+      <td>-0.176</td>
+      <td>15,929.167</td>
+      <td>TIGHTEN threshold + add enrichment / rules-engine filters</td>
+    </tr>
+    <tr>
+      <td>R4</td>
+      <td>8860</td>
+      <td>0.002</td>
+      <td>0.052</td>
+      <td>-0.052</td>
+      <td>-0.089</td>
+      <td>6,499.029</td>
+      <td>TIGHTEN threshold + add enrichment / rules-engine filters</td>
+    </tr>
+    <tr>
+      <td>R10</td>
+      <td>3147</td>
+      <td>0.004</td>
+      <td>0.031</td>
+      <td>-0.031</td>
+      <td>-0.031</td>
+      <td>1,952.016</td>
+      <td>TIGHTEN threshold + add enrichment / rules-engine filters</td>
+    </tr>
+    <tr>
+      <td>R9</td>
+      <td>2554</td>
+      <td>0.080</td>
+      <td>0.486</td>
+      <td>-0.040</td>
+      <td>-0.000</td>
+      <td>943.129</td>
+      <td>TIGHTEN threshold + add enrichment / rules-engine filters</td>
+    </tr>
+    <tr>
+      <td>R3</td>
+      <td>1190</td>
+      <td>0.006</td>
+      <td>0.017</td>
+      <td>-0.017</td>
+      <td>-0.011</td>
+      <td>723.582</td>
+      <td>TIGHTEN threshold + add enrichment / rules-engine filters</td>
+    </tr>
+  </tbody>
+</table>
+<h2>Notes</h2>
+<ul>
+<li>Prioritize rules with high <b>priority_score</b>. Scores combine alert volume, regressions, and precision/recall shortfalls.</li>
+<li>Suggested actions include tightening thresholds, adding enrichment rules (external signals), or loosening thresholds where detection is unacceptably low and workload allows.</li>
+</ul>
+</body></html>

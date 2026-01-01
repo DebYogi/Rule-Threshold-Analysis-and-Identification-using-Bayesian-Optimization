@@ -1,0 +1,11 @@
+rule_id,alerts_before,precision_before,recall_before,delta_TPR,delta_FPR,priority_score,recommendation
+R7,248,0.004032258064516129,0.1111111111111111,-0.1111111111111111,-0.12405826217980914,228.20891779135138,TIGHTEN threshold or add enrichment (moderate workload)
+R4,108,0.0,0.0,0.0,-0.05424409844299347,102.86521346057259,TIGHTEN threshold or add enrichment (moderate workload)
+R3,20,0.0,0.0,0.0,-0.010045203415369162,42.6,TIGHTEN threshold or add enrichment (moderate workload)
+R8,20,0.0,0.0,0.0,-0.008538422903063787,42.6,TIGHTEN threshold or add enrichment (moderate workload)
+R1,6,0.16666666666666666,0.1111111111111111,-0.1111111111111111,-0.0010045203415369162,30.7,TIGHTEN threshold or add enrichment (moderate workload)
+R2,0,0.0,0.0,0.0,0.0,30.6,TIGHTEN threshold or add enrichment (moderate workload)
+R5,0,0.0,0.0,0.0,0.0,30.6,TIGHTEN threshold or add enrichment (moderate workload)
+R10,0,0.0,0.0,0.0,0.0,30.6,TIGHTEN threshold or add enrichment (moderate workload)
+R9,42,0.07142857142857142,0.3333333333333333,0.0,0.0,16.58571428571429,TIGHTEN threshold or add enrichment (moderate workload)
+R6,11,0.2727272727272727,0.3333333333333333,0.5555555555555556,0.06278252134605726,6.278252134605726,RETAIN and monitor

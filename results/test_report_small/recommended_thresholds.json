@@ -1,0 +1,17 @@
+{
+  "rule1_amount": 106419.68123210732,
+  "rule2_count": 19,
+  "rule2_hours": 20,
+  "rule3_risk_delta": 0.6277793680069719,
+  "rule4_hour_start": 10,
+  "rule4_hour_end": 23,
+  "rule4_freq": 20,
+  "rule5_report_threshold": 12948.009742662693,
+  "rule5_freq": 6,
+  "rule6_country_risk": 0.4091258068108607,
+  "rule7_new_counterparties": 10,
+  "rule7_days": 68,
+  "rule8_velocity": 12568.183004850802,
+  "rule10_network_size": 50,
+  "rule10_clustering": 0.3775686851477522
+}

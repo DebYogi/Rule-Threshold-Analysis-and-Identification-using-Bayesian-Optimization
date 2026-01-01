@@ -1,0 +1,74 @@
+<html><head><title>Per-Rule Recommendations</title></head><body>
+<h1>Per-Rule Recommendations (top 5)</h1>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>rule_id</th>
+      <th>alerts_before</th>
+      <th>precision_before</th>
+      <th>recall_before</th>
+      <th>delta_TPR</th>
+      <th>delta_FPR</th>
+      <th>priority_score</th>
+      <th>recommendation</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>R7</td>
+      <td>248</td>
+      <td>0.004</td>
+      <td>0.111</td>
+      <td>-0.111</td>
+      <td>-0.124</td>
+      <td>228.209</td>
+      <td>TIGHTEN threshold or add enrichment (moderate workload)</td>
+    </tr>
+    <tr>
+      <td>R4</td>
+      <td>108</td>
+      <td>0.000</td>
+      <td>0.000</td>
+      <td>0.000</td>
+      <td>-0.054</td>
+      <td>102.865</td>
+      <td>TIGHTEN threshold or add enrichment (moderate workload)</td>
+    </tr>
+    <tr>
+      <td>R3</td>
+      <td>20</td>
+      <td>0.000</td>
+      <td>0.000</td>
+      <td>0.000</td>
+      <td>-0.010</td>
+      <td>42.600</td>
+      <td>TIGHTEN threshold or add enrichment (moderate workload)</td>
+    </tr>
+    <tr>
+      <td>R8</td>
+      <td>20</td>
+      <td>0.000</td>
+      <td>0.000</td>
+      <td>0.000</td>
+      <td>-0.009</td>
+      <td>42.600</td>
+      <td>TIGHTEN threshold or add enrichment (moderate workload)</td>
+    </tr>
+    <tr>
+      <td>R1</td>
+      <td>6</td>
+      <td>0.167</td>
+      <td>0.111</td>
+      <td>-0.111</td>
+      <td>-0.001</td>
+      <td>30.700</td>
+      <td>TIGHTEN threshold or add enrichment (moderate workload)</td>
+    </tr>
+  </tbody>
+</table>
+<h2>Notes</h2>
+<ul>
+<li>Prioritize rules with high <b>priority_score</b>. Scores combine alert volume, regressions, and precision/recall shortfalls.</li>
+<li>Suggested actions include tightening thresholds, adding enrichment rules (external signals), or loosening thresholds where detection is unacceptably low and workload allows.</li>
+</ul>
+</body></html>

@@ -1,0 +1,12 @@
+numpy
+pandas
+scikit-learn
+scipy
+plotly
+tqdm
+torch
+gpytorch
+botorch
+cupy
+pytest
+optuna
